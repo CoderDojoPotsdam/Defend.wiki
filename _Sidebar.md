@@ -1,4 +1,0 @@
-### Vorbereitung
-* a
-* b
-* c
