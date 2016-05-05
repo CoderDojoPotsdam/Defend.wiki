@@ -1,2 +1,2 @@
 ====Defend-Wiki====
-[[Startseite|Home]]
+[[Home|Startseite]]
